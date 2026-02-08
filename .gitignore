@@ -1,0 +1,22 @@
+# Hytale Server Docker (cloned by init.sh)
+hytale-server-docker/
+
+# Claude Code
+.claude/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*~
